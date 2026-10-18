@@ -15,3 +15,6 @@ TOTP = Time-Based One-Time Password
 FIDO2 / WebAuthn キー Fast IDentity Online
 
 PKCE（Proof Key for Code Exchange）
+
+JSON Web Token（JWT）
+
