@@ -7,3 +7,8 @@ OIDC（PKCEを使用したAuthorization Code Flow）：アプリは、必要な�
 3.
 
 https://auth0.com/jp/intro-to-iam
+
+
+用語:
+TOTP = Time-Based One-Time Password
+FIDO2 / WebAuthn キー Fast IDentity Online
